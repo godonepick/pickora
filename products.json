@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
     {
       "code": "P0001",
@@ -629,6 +629,48 @@
         "실내동물원",
         "하남",
         "아이랑"
+      ]
+    },
+    {
+      "code": "P0046",
+      "name": "하코리 냉장고 정리 대형 다용도 트레이, 4개, 투명",
+      "price": 9900,
+      "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/3321/a2dd12d711aba0b42166269cd374624a4e7b7909ed5ecdd84186d6ded782.png",
+      "link": "https://link.coupang.com/a/i3QwlCkxu8",
+      "date": "2026-11-29",
+      "category": "주방",
+      "tags": [
+        "냉장고정리",
+        "정리트레이",
+        "수납"
+      ]
+    },
+    {
+      "code": "P0047",
+      "name": "리빙코코 냉장고 계란 트레이 30구 국내생산, 1개, 반투명",
+      "price": 8400,
+      "image": "https://t4a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/1690/15a0bc1a821fac209c3c37d0db4213f9699a34c100e6641996d407c0bbe9.png",
+      "link": "https://link.coupang.com/a/i3QtYt8c6C",
+      "date": "2026-11-29",
+      "category": "주방",
+      "tags": [
+        "계란보관함",
+        "에그트레이",
+        "냉장고정리"
+      ]
+    },
+    {
+      "code": "P0048",
+      "name": "펄픽스 깔끔한 냉장고 정리 트레이 도어 포켓, 5개, 화이트",
+      "price": 7000,
+      "image": "https://t4c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/8d90/c3de89bb4cd818493f508f1520cf6f8873e4ee53feecd72a3f16b927c361.jpg",
+      "link": "https://link.coupang.com/a/i3Qw5bMk0a",
+      "date": "2026-11-29",
+      "category": "주방",
+      "tags": [
+        "도어포켓",
+        "냉장고정리",
+        "정리트레이"
       ]
     }
   ]
