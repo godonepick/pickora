@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "items": [
     {
       "code": "P0001",
@@ -587,6 +587,48 @@
         "옷정리트레이",
         "옷장수납",
         "니트정리"
+      ]
+    },
+    {
+      "code": "P0043",
+      "name": "[서울/삼성] 씨라이프코엑스아쿠아리움_성인권/어린이권/커플권",
+      "price": 25000,
+      "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00186371/0c053acd-405b-4bac-82e5-de6c930b5864.jpg",
+      "link": "https://link.coupang.com/a/i3PPFSeff2",
+      "date": "2026-11-28",
+      "category": "여행·호텔",
+      "tags": [
+        "아쿠아리움",
+        "코엑스",
+        "입장권"
+      ]
+    },
+    {
+      "code": "P0044",
+      "name": "[경기] 원마운트 스노우파크",
+      "price": 24900,
+      "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00668506/17fef0c8-96fe-48b0-9a2b-b7d15d9cf162.jpg",
+      "link": "https://link.coupang.com/a/i3PQioHC0G",
+      "date": "2026-11-28",
+      "category": "여행·호텔",
+      "tags": [
+        "스노우파크",
+        "일산",
+        "겨울놀이"
+      ]
+    },
+    {
+      "code": "P0045",
+      "name": "[경기] 주렁주렁 실내 동물원 하남점",
+      "price": 23500,
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A01310520/1a1e5a89-a752-40f3-b299-730afd950180.jpg",
+      "link": "https://link.coupang.com/a/i3PQXU4Qwe",
+      "date": "2026-11-28",
+      "category": "여행·호텔",
+      "tags": [
+        "실내동물원",
+        "하남",
+        "아이랑"
       ]
     }
   ]
