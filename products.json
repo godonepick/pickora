@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
     {
       "code": "P0001",
@@ -671,6 +671,48 @@
         "도어포켓",
         "냉장고정리",
         "정리트레이"
+      ]
+    },
+    {
+      "code": "P0049",
+      "name": "모윰 5단 분유케이스, 클라우드화이트, 1개",
+      "price": 17900,
+      "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2981704141012511-1f5192e9-cd6a-49d1-b198-8348f5830bb8.jpg",
+      "link": "https://link.coupang.com/a/i5lVCes8NU",
+      "date": "2026-11-30",
+      "category": "육아용품",
+      "tags": [
+        "분유케이스",
+        "분유소분",
+        "외출"
+      ]
+    },
+    {
+      "code": "P0050",
+      "name": "코니아일랜드 휴대용 기저귀 교체 매트, 모던숲, 1개",
+      "price": 17900,
+      "image": "https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2020/04/11/14/0/4464a7ef-bb63-4254-9f7e-9afa8cd60c84.jpg",
+      "link": "https://link.coupang.com/a/i5lUWtHlBI",
+      "date": "2026-11-30",
+      "category": "육아용품",
+      "tags": [
+        "기저귀매트",
+        "휴대용매트",
+        "외출"
+      ]
+    },
+    {
+      "code": "P0051",
+      "name": "프로그 향기나는 기저귀봉투 베이비파우더향 100p, 4개",
+      "price": 11120,
+      "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/482542550198005-5762a26c-8b1c-4259-8e00-dbfbc5f6da85.jpg",
+      "link": "https://link.coupang.com/a/i5lUib4R52",
+      "date": "2026-11-30",
+      "category": "육아용품",
+      "tags": [
+        "기저귀봉투",
+        "기저귀쓰레기봉투",
+        "외출"
       ]
     }
   ]
