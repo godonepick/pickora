@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
       "code": "P0001",
@@ -713,6 +713,48 @@
         "기저귀봉투",
         "기저귀쓰레기봉투",
         "외출"
+      ]
+    },
+    {
+      "code": "P0052",
+      "name": "코멧 홈 규조토 욕실 매트, 그레이",
+      "price": 8990,
+      "image": "https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/295814555487610-ddb27eac-f546-42bc-b5ec-ecd18bd1ffeb.jpg",
+      "link": "https://link.coupang.com/a/i6Z1lmx4Oi",
+      "date": "2026-12-01",
+      "category": "욕실",
+      "tags": [
+        "규조토발매트",
+        "욕실매트",
+        "발판"
+      ]
+    },
+    {
+      "code": "P0053",
+      "name": "코멧 욕실 퍼즐매트 30 x 30 cm, 화이트 + 그레이, 16개",
+      "price": 11990,
+      "image": "https://t4c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/4034307175605088-b283b054-fe52-433a-aa2a-94be7c284bc3.jpg",
+      "link": "https://link.coupang.com/a/i6Z2yjc1Se",
+      "date": "2026-12-01",
+      "category": "욕실",
+      "tags": [
+        "욕실퍼즐매트",
+        "욕조매트",
+        "욕실바닥"
+      ]
+    },
+    {
+      "code": "P0054",
+      "name": "라미슈즈 1+1 색상조합 미끄럼방지 물빠짐 욕실화 THE리프 욕실 슬리퍼 세트, 1세트, 애쉬브라운+다크그린",
+      "price": 9800,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/5a236e7a-4cc1-4a1e-aad3-2c6e9cc3d2fb_fixing_v2.png",
+      "link": "https://link.coupang.com/a/i6Z3LvL6rY",
+      "date": "2026-12-01",
+      "category": "욕실",
+      "tags": [
+        "욕실화",
+        "욕실슬리퍼",
+        "물빠짐"
       ]
     }
   ]
