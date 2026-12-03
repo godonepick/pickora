@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "code": "P0001",
@@ -797,6 +797,48 @@
         "성에방지커버",
         "앞유리덮개",
         "SUV용품"
+      ]
+    },
+    {
+      "code": "P0058",
+      "name": "야스트 가죽 데스크 매트 책상 패드 테이블 논슬립 와이드 대형 마우스 장패드, 라이트 그레이",
+      "price": 11900,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/8deb/5179898048f632a65fc6309cc06b98d2f82ca6fcddf582e1a88d1af85ed3.jpg",
+      "link": "https://link.coupang.com/a/jbiJmeJ9gW",
+      "date": "2026-12-03",
+      "category": "디지털·데스크",
+      "tags": [
+        "데스크매트",
+        "장패드",
+        "책상정리"
+      ]
+    },
+    {
+      "code": "P0059",
+      "name": "만만템 헤드셋 거치대 스탠드 걸이, 블랙, MMT-066",
+      "price": 16900,
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/832a/8bb665153dbdbaa8d7940ab29127510a3f4547347c8efeaf8d160172037c.png",
+      "link": "https://link.coupang.com/a/jbiKHd8T6q",
+      "date": "2026-12-03",
+      "category": "디지털·데스크",
+      "tags": [
+        "헤드셋거치대",
+        "헤드폰스탠드",
+        "데스크셋업"
+      ]
+    },
+    {
+      "code": "P0060",
+      "name": "락톡마켓 데스크 오거나이저 연필꽂이 서랍식 멀티 펜꽂이 수납 정리함, 1개, 화이트",
+      "price": 12500,
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/735a/0eea58d4299958dbb43d204ea7e093d91a0514c88d8d3d49405f2afe13b5.png",
+      "link": "https://link.coupang.com/a/jbiL4QL4M0",
+      "date": "2026-12-03",
+      "category": "디지털·데스크",
+      "tags": [
+        "펜꽂이",
+        "데스크오거나이저",
+        "책상정리함"
       ]
     }
   ]
