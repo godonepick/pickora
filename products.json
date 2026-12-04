@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "code": "P0001",
@@ -839,6 +839,48 @@
         "펜꽂이",
         "데스크오거나이저",
         "책상정리함"
+      ]
+    },
+    {
+      "code": "P0061",
+      "name": "아크배라 좁은 현관 미니 신발장 정리대, 60cm, 블랙5단, 1개",
+      "price": 13900,
+      "image": "https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/9534b48a-1184-4fab-a7fb-2ea4ee5b5b4a_fixing_v2.png",
+      "link": "https://link.coupang.com/a/jcXEWgF9BA",
+      "date": "2026-12-04",
+      "category": "생활·살림",
+      "tags": [
+        "신발정리대",
+        "현관정리",
+        "신발장"
+      ]
+    },
+    {
+      "code": "P0062",
+      "name": "리템 우산꽂이 자석형 5구, 화이트, 1개",
+      "price": 6930,
+      "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/rs_quotation_api/ovoqvabf/09d0dc05ff45404b95883610460b7130.jpg",
+      "link": "https://link.coupang.com/a/jcXGdixSVg",
+      "date": "2026-12-04",
+      "category": "생활·살림",
+      "tags": [
+        "우산꽂이",
+        "자석우산꽂이",
+        "현관정리"
+      ]
+    },
+    {
+      "code": "P0063",
+      "name": "코멧 홈 미끄럼방지 쿠션 코일 현관 매트, 그레이 + 블랙, 1개",
+      "price": 10990,
+      "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/783624952574487-926ef920-c930-413f-86d2-29a826496a23.jpg",
+      "link": "https://link.coupang.com/a/jcXHFbTTB6",
+      "date": "2026-12-04",
+      "category": "생활·살림",
+      "tags": [
+        "현관매트",
+        "코일매트",
+        "현관정리"
       ]
     }
   ]
