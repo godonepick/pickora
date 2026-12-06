@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "code": "P0001",
@@ -965,6 +965,48 @@
         "행주건조대",
         "접이식",
         "키친아트"
+      ]
+    },
+    {
+      "code": "P0070",
+      "name": "너브 5포켓 유모차 기저귀 가방 정리함, 1개, 블랙",
+      "price": 22900,
+      "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/a750/2bc4e07f5746add021bc4e5302b03749e8d9f6cdc4def168b20333fc9077.png",
+      "link": "https://link.coupang.com/a/jgXkcROsRE",
+      "date": "2026-12-07",
+      "category": "육아용품",
+      "tags": [
+        "유모차정리함",
+        "기저귀가방",
+        "외출"
+      ]
+    },
+    {
+      "code": "P0071",
+      "name": "탐사 3in1 유모차 2구 컵홀더 + 스마트폰 거치대 세트, 블랙, 1세트",
+      "price": 16950,
+      "image": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/709556155704716-234c1671-a818-42c5-a769-4beec5693ac8.jpg",
+      "link": "https://link.coupang.com/a/jgXlz9xado",
+      "date": "2026-12-07",
+      "category": "육아용품",
+      "tags": [
+        "유모차컵홀더",
+        "폰거치대",
+        "외출"
+      ]
+    },
+    {
+      "code": "P0072",
+      "name": "노르디코 유모차걸이, 블랙, 2개",
+      "price": 6900,
+      "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/787d/0f016192cf46a31ce747435c0a60d379fc73203de407b54a27b05c43ca63.jpg",
+      "link": "https://link.coupang.com/a/jgXmXckmgS",
+      "date": "2026-12-07",
+      "category": "육아용품",
+      "tags": [
+        "유모차걸이",
+        "유모차고리",
+        "외출"
       ]
     }
   ]
