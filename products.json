@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
     {
       "code": "P0001",
@@ -881,6 +881,48 @@
         "현관매트",
         "코일매트",
         "현관정리"
+      ]
+    },
+    {
+      "code": "P0064",
+      "name": "[서울] 서울레저파크 어린이회관 눈썰매장(아이랑가볼만한곳~!)",
+      "price": 13500,
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00668506/86b36d60-b3c2-4dcc-bbe3-092c4ae16748.jpg",
+      "link": "https://link.coupang.com/a/jfMeC6wH6a",
+      "date": "2026-12-05",
+      "category": "여행·호텔",
+      "tags": [
+        "눈썰매장",
+        "어린이회관",
+        "광진구"
+      ]
+    },
+    {
+      "code": "P0065",
+      "name": "[서울] 롯데월드 아이스링크",
+      "price": 19000,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A01310517/50a89718-ac98-4f72-a12e-5c847c313776.jpg",
+      "link": "https://link.coupang.com/a/jfMfiNrtw4",
+      "date": "2026-12-05",
+      "category": "여행·호텔",
+      "tags": [
+        "아이스링크",
+        "롯데월드",
+        "스케이트"
+      ]
+    },
+    {
+      "code": "P0066",
+      "name": "[고창] 상하농원 [딸기 농부 체험]",
+      "price": 25000,
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00217645/e49c9f0f-79ee-47ff-a52c-6d64047a9a0a.jpg",
+      "link": "https://link.coupang.com/a/jfMfYvhKjQ",
+      "date": "2026-12-05",
+      "category": "여행·호텔",
+      "tags": [
+        "딸기체험",
+        "상하농원",
+        "고창"
       ]
     }
   ]
