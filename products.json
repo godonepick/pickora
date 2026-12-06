@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
     {
       "code": "P0001",
@@ -923,6 +923,48 @@
         "딸기체험",
         "상하농원",
         "고창"
+      ]
+    },
+    {
+      "code": "P0067",
+      "name": "퍼스트리빙 스텐 싱크 배수구 거름망 중 135mm, 1개",
+      "price": 4100,
+      "image": "https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/487f/aa27dc7e16d2141d7887c05dff88551fdac1169dfe3c41c44679f499a658.jpg",
+      "link": "https://link.coupang.com/a/jfMPGapRFk",
+      "date": "2026-12-06",
+      "category": "주방",
+      "tags": [
+        "배수구거름망",
+        "스텐거름망",
+        "싱크대"
+      ]
+    },
+    {
+      "code": "P0068",
+      "name": "코멧 스테인레스 걸이식 도마 거치대 2단, 1개",
+      "price": 7970,
+      "image": "https://t4c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/471271078293083-16cacf16-9c89-47c4-8390-c16eb272eb90.jpg",
+      "link": "https://link.coupang.com/a/jfMQlD4bWS",
+      "date": "2026-12-06",
+      "category": "주방",
+      "tags": [
+        "도마거치대",
+        "도마정리",
+        "주방정리"
+      ]
+    },
+    {
+      "code": "P0069",
+      "name": "키친아트 스탠드 접이식 행주 건조대, 실버, 1개",
+      "price": 7290,
+      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/1cbb/59342ae5ac2179313c524a4e979af26f4a0f12fe5a59deb24aa837d98fa6.jpg",
+      "link": "https://link.coupang.com/a/jfMQ031JxA",
+      "date": "2026-12-06",
+      "category": "주방",
+      "tags": [
+        "행주건조대",
+        "접이식",
+        "키친아트"
       ]
     }
   ]
