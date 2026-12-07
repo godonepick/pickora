@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
       "code": "P0001",
@@ -1007,6 +1007,48 @@
         "유모차걸이",
         "유모차고리",
         "외출"
+      ]
+    },
+    {
+      "code": "P0073",
+      "name": "스카치브라이트 쓰리엠 유리닦이, 그레이, 2개",
+      "price": 7600,
+      "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/cd07496f-cb7c-4530-a334-69a3839d0c5c917488534508840470.png",
+      "link": "https://link.coupang.com/a/jiIta30PKu",
+      "date": "2026-12-08",
+      "category": "욕실",
+      "tags": [
+        "유리닦이",
+        "스퀴지",
+        "욕실청소"
+      ]
+    },
+    {
+      "code": "P0074",
+      "name": "플라이토 실리콘 배수구 덮개 거름망, 그레이, 2개",
+      "price": 4200,
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/42bb/04add5d797418ec2d944914d8f629f2473427e78ad450bb8b62ef78ba6c3.jpg",
+      "link": "https://link.coupang.com/a/jiIy5KGcKG",
+      "date": "2026-12-08",
+      "category": "욕실",
+      "tags": [
+        "배수구덮개",
+        "배수구거름망",
+        "욕실청소"
+      ]
+    },
+    {
+      "code": "P0075",
+      "name": "삼정크린마스터 욕실 청소용 핸들 바닥솔 + 타일솔 + 틈새솔 + 후크 3p 세트, 화이트 +그레이(솔), 투명(후크), 1세트",
+      "price": 9900,
+      "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/06/01/11/8/e98c9442-8a7a-4ddd-aca7-069be1f95650.jpg",
+      "link": "https://link.coupang.com/a/jiIvHbe4LB",
+      "date": "2026-12-08",
+      "category": "욕실",
+      "tags": [
+        "욕실청소솔",
+        "틈새솔",
+        "욕실청소"
       ]
     }
   ]
