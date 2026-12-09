@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
     {
       "code": "P0001",
@@ -1091,6 +1091,48 @@
         "방풍비닐",
         "외풍차단",
         "창문비닐"
+      ]
+    },
+    {
+      "code": "P0079",
+      "name": "디오셀 케이블 선정리 클립, 30개, 블랙",
+      "price": 4150,
+      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2022/12/01/13/3/e587ce07-8b90-4c44-a124-484cb46946c0.jpg",
+      "link": "https://link.coupang.com/a/jlVX0U1IPs",
+      "date": "2026-12-10",
+      "category": "디지털·데스크",
+      "tags": [
+        "선정리",
+        "케이블클립",
+        "책상정리"
+      ]
+    },
+    {
+      "code": "P0080",
+      "name": "스토리빙 멀티탭 보관함, 1개, 화이트",
+      "price": 5360,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/advertiser/1753172074640/9b1985cb-61e1-4c35-8253-07bbad0a8fb5.jpg",
+      "link": "https://link.coupang.com/a/jlVYMfMsEu",
+      "date": "2026-12-10",
+      "category": "디지털·데스크",
+      "tags": [
+        "멀티탭정리함",
+        "케이블박스",
+        "선정리"
+      ]
+    },
+    {
+      "code": "P0081",
+      "name": "엔더 벨크로 케이블 타이, 50개, 블랙",
+      "price": 4900,
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/6767/40d224f9dd147de8aa4e6c5e2593370dc136417759ac422ab14da09a9baa.jpg",
+      "link": "https://link.coupang.com/a/jlVZt9NM5I",
+      "date": "2026-12-10",
+      "category": "디지털·데스크",
+      "tags": [
+        "벨크로타이",
+        "케이블타이",
+        "선정리"
       ]
     }
   ]
