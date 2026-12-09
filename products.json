@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "code": "P0001",
@@ -1049,6 +1049,48 @@
         "욕실청소솔",
         "틈새솔",
         "욕실청소"
+      ]
+    },
+    {
+      "code": "P0076",
+      "name": "코멧 국내생산 사계절 우레탄 문풍지 3M, 5개",
+      "price": 6010,
+      "image": "https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/58738805704058-bde1e6de-a9b7-4418-b17e-b492e35d61c0.jpg",
+      "link": "https://link.coupang.com/a/jlVT32qGSy",
+      "date": "2026-12-09",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "문풍지",
+        "외풍차단",
+        "창문틈"
+      ]
+    },
+    {
+      "code": "P0077",
+      "name": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지, 10m, 1개",
+      "price": 8890,
+      "image": "https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/340798285937505-4c663821-8554-4ba9-ae32-54b4f581c502.jpg",
+      "link": "https://link.coupang.com/a/jlVUL13P3s",
+      "date": "2026-12-09",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "단열뽁뽁이",
+        "에어캡",
+        "창문단열"
+      ]
+    },
+    {
+      "code": "P0078",
+      "name": "스카치 외풍차단 특수비닐, 대형 (2.1 x 2.8m), 3개",
+      "price": 15260,
+      "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/28dc9839-ced2-4f4c-9c75-5099f7ae28c36616760377860922011.png",
+      "link": "https://link.coupang.com/a/jlVVt72ABV",
+      "date": "2026-12-09",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "방풍비닐",
+        "외풍차단",
+        "창문비닐"
       ]
     }
   ]
