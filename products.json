@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "code": "P0001",
@@ -1133,6 +1133,48 @@
         "벨크로타이",
         "케이블타이",
         "선정리"
+      ]
+    },
+    {
+      "code": "P0082",
+      "name": "코멧 홈 메쉬 사각 세탁망 50 x 60 cm, 화이트, 4개",
+      "price": 4830,
+      "image": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2439232154685573-b79d6557-fdfe-4518-afef-9e38a133a802.png",
+      "link": "https://link.coupang.com/a/joz0pTAIlU",
+      "date": "2026-12-11",
+      "category": "생활·살림",
+      "tags": [
+        "세탁망",
+        "니트세탁",
+        "빨래"
+      ]
+    },
+    {
+      "code": "P0083",
+      "name": "필립스 보풀제거기, GC-026, 블루",
+      "price": 12900,
+      "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/489027555375394-c847365d-ce52-429b-8d27-e734d1a55990.jpg",
+      "link": "https://link.coupang.com/a/joz02KVWpw",
+      "date": "2026-12-11",
+      "category": "생활·살림",
+      "tags": [
+        "보풀제거기",
+        "니트관리",
+        "필립스"
+      ]
+    },
+    {
+      "code": "P0084",
+      "name": "로켓팝 스웨터 건조망, 혼합색상, 1개",
+      "price": 7840,
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/11/03/11/6/737b6a4a-c618-410d-b1c2-70fbe9613328.jpg",
+      "link": "https://link.coupang.com/a/joz2vxZT2a",
+      "date": "2026-12-11",
+      "category": "생활·살림",
+      "tags": [
+        "스웨터건조망",
+        "니트건조",
+        "빨래건조대"
       ]
     }
   ]
