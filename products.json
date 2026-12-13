@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "code": "P0001",
@@ -1259,6 +1259,48 @@
         "키친타올걸이",
         "키친타올거치대",
         "스텐주방"
+      ]
+    },
+    {
+      "code": "P0091",
+      "name": "코멧 길이조절 아동용 옷걸이, 그레이, 20개",
+      "price": 8120,
+      "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/356561871098671-c1fedde6-ed26-472d-9341-7b611975c69e.jpg",
+      "link": "https://link.coupang.com/a/jsBAZ99o60",
+      "date": "2026-12-14",
+      "category": "육아용품",
+      "tags": [
+        "아동옷걸이",
+        "아기옷정리",
+        "수납"
+      ]
+    },
+    {
+      "code": "P0092",
+      "name": "오브릭스 한눈에 보이는 투명 장난감 정리함, 2개, 화이트",
+      "price": 10200,
+      "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/6d05/3898377b838e925837e8b74f5d579d6314b52bef5c30eb32f04ae28c6bf7.png",
+      "link": "https://link.coupang.com/a/jsBCbB6Y5Q",
+      "date": "2026-12-14",
+      "category": "육아용품",
+      "tags": [
+        "장난감정리함",
+        "투명수납함",
+        "아기방정리"
+      ]
+    },
+    {
+      "code": "P0093",
+      "name": "디디햅 더깨끗한 기저귀바구니 칸막이 정리함 다용도 패브릭 수납함 누빔 가방, 아이보리",
+      "price": 25200,
+      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/68ef/097f84afd0d9c0c334b30b4829b93bfd4ce62407a4cbb4ce4167e5930192.png",
+      "link": "https://link.coupang.com/a/jsBDsCrQxo",
+      "date": "2026-12-14",
+      "category": "육아용품",
+      "tags": [
+        "기저귀정리함",
+        "기저귀바구니",
+        "패브릭수납"
       ]
     }
   ]
