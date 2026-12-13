@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
     {
       "code": "P0001",
@@ -1175,6 +1175,48 @@
         "스웨터건조망",
         "니트건조",
         "빨래건조대"
+      ]
+    },
+    {
+      "code": "P0085",
+      "name": "[충남] 스플라스 리솜 온천 워터파크 (~27.02.28)/국내온천여행/리솜리조트/덕산온천",
+      "price": 28100,
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00221268/8bd01d7c-5dda-4358-82ac-1cbe9d677d4a.jpg",
+      "link": "https://link.coupang.com/a/jq9ZuHyFoq",
+      "date": "2026-12-12",
+      "category": "여행·호텔",
+      "tags": [
+        "스플라스리솜",
+        "덕산온천",
+        "온천워터파크"
+      ]
+    },
+    {
+      "code": "P0086",
+      "name": "[포천] [포천] 신북온천 실내바데풀+온천스파(11/3~1/31) / 찜질방미포함",
+      "price": 18000,
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00221268/4e23d4de-0ae8-43e3-8080-0df2a20fd1b3.jpg",
+      "link": "https://link.coupang.com/a/jq9Z70IAcm",
+      "date": "2026-12-12",
+      "category": "여행·호텔",
+      "tags": [
+        "신북온천",
+        "포천온천",
+        "실내바데풀"
+      ]
+    },
+    {
+      "code": "P0087",
+      "name": "[인천] 파라다이스시티 씨메르 아쿠아스파권/찜질스파권 (12-2월)",
+      "price": 28500,
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A01310517/ecb4902a-9f25-4b7b-a018-acae060609aa.jpg",
+      "link": "https://link.coupang.com/a/jq9YRyGwkC",
+      "date": "2026-12-12",
+      "category": "여행·호텔",
+      "tags": [
+        "씨메르",
+        "파라다이스시티",
+        "인천스파"
       ]
     }
   ]
