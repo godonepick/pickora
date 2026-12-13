@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {
       "code": "P0001",
@@ -1217,6 +1217,48 @@
         "씨메르",
         "파라다이스시티",
         "인천스파"
+      ]
+    },
+    {
+      "code": "P0088",
+      "name": "클린로아 304 올스텐 물빠짐 2구 수저통, 1개, 실버",
+      "price": 15700,
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/ffac/944c207bed7d387520923d49b6f78ecac295b486b288cdd3dad487e9e899.png",
+      "link": "https://link.coupang.com/a/jraabzdCzQ",
+      "date": "2026-12-13",
+      "category": "주방",
+      "tags": [
+        "수저통",
+        "물빠짐수저통",
+        "스텐수저통"
+      ]
+    },
+    {
+      "code": "P0089",
+      "name": "WHH 주방선반 이중 수납 양념통 정리함 조미료 정리함, 1개, 블랙",
+      "price": 18800,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/4086/e6cef33d177cbd8ce1b7f0f72792dd75a9bc2ff0b19628867971ac9e1114.jpg",
+      "link": "https://link.coupang.com/a/jraaQrQw6C",
+      "date": "2026-12-13",
+      "category": "주방",
+      "tags": [
+        "양념통정리",
+        "주방선반",
+        "조미료정리함"
+      ]
+    },
+    {
+      "code": "P0090",
+      "name": "바른리빙 스텐 스텐드형 키친타올 거치대, 실버, 1개",
+      "price": 8900,
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/492x492ex/image/rs_quotation_api/kjvqspia/e8e7c174fce147028aeb1712b7db9d17.jpg",
+      "link": "https://link.coupang.com/a/jq99w54aQe",
+      "date": "2026-12-13",
+      "category": "주방",
+      "tags": [
+        "키친타올걸이",
+        "키친타올거치대",
+        "스텐주방"
       ]
     }
   ]
