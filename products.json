@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "code": "P0001",
@@ -1301,6 +1301,48 @@
         "기저귀정리함",
         "기저귀바구니",
         "패브릭수납"
+      ]
+    },
+    {
+      "code": "P0094",
+      "name": "디오벨러 스테인리스 무타공 욕실 코너선반 스텐, 2개, 스텐 실버",
+      "price": 12990,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/ea6e/5178c613786c121e8c8a50a5ca8d1a0c3e80c581dc437f9b0ac981fb92ac.png",
+      "link": "https://link.coupang.com/a/jueQ22Oiiq",
+      "date": "2026-12-15",
+      "category": "욕실",
+      "tags": [
+        "코너선반",
+        "무타공",
+        "욕실수납"
+      ]
+    },
+    {
+      "code": "P0095",
+      "name": "헤인느 강력 접착 스텐 칫솔꽂이 세트, 1세트, 4인용",
+      "price": 12800,
+      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/815e/02e87f00535a1a4db789c37a17b55106cadf82403bb3b1e2a629987621ce.png",
+      "link": "https://link.coupang.com/a/jueSK18ENM",
+      "date": "2026-12-15",
+      "category": "욕실",
+      "tags": [
+        "칫솔꽂이",
+        "무타공",
+        "욕실정리"
+      ]
+    },
+    {
+      "code": "P0096",
+      "name": "알뜰홈즈 무타공 접착식 욕실 알루미늄 수건걸이 50cm, 화이트, 1개",
+      "price": 8090,
+      "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f69c/25fb58c870280541cd01cb677eb33e45ee1b38522ec25bbd59063747f065.png",
+      "link": "https://link.coupang.com/a/jueUcloYWy",
+      "date": "2026-12-15",
+      "category": "욕실",
+      "tags": [
+        "수건걸이",
+        "무타공",
+        "접착식"
       ]
     }
   ]
