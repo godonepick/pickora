@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "code": "P0001",
@@ -1343,6 +1343,48 @@
         "수건걸이",
         "무타공",
         "접착식"
+      ]
+    },
+    {
+      "code": "P0097",
+      "name": "앤코튼 크리스마스 헤븐 테이블 러너 체크, 레드체크, 6인용(30 x 220 cm), 1개",
+      "price": 15200,
+      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/492x492ex/image/rs_quotation_api/khqrl0hg/fd1dcc77eedb475691278bfed1367a7c.jpg",
+      "link": "https://link.coupang.com/a/jvUAOlZPSC",
+      "date": "2026-12-16",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "테이블러너",
+        "크리스마스",
+        "홈파티"
+      ]
+    },
+    {
+      "code": "P0098",
+      "name": "LED 메모리형 앵두전구 100구, 전구색, 8M, 1개",
+      "price": 10300,
+      "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/7b74/035abd1388d47fc08140f21945c8565a01e01ba457bba64b0c1a796ad4ae.jpg",
+      "link": "https://link.coupang.com/a/jvUBwep07E",
+      "date": "2026-12-16",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "앵두전구",
+        "줄조명",
+        "크리스마스조명"
+      ]
+    },
+    {
+      "code": "P0099",
+      "name": "오릴리 크리스마스 파티 플라워 디자인 종이 냅킨 홀리데이 4탄, 2세트, 20개입, 홀리 윈터 33cm",
+      "price": 11000,
+      "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/3346/351051ef5e929b53127b2f7bf961b99127137c6eaf543cafdadd7d0ecb51.jpg",
+      "link": "https://link.coupang.com/a/jvUCee48iG",
+      "date": "2026-12-16",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "크리스마스냅킨",
+        "종이냅킨",
+        "파티용품"
       ]
     }
   ]
