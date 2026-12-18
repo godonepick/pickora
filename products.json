@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "items": [
     {
       "code": "P0001",
@@ -1385,6 +1385,48 @@
         "크리스마스냅킨",
         "종이냅킨",
         "파티용품"
+      ]
+    },
+    {
+      "code": "P0100",
+      "name": "코멧 이불 압축팩, 5개입, 1개",
+      "price": 7990,
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/997610570099452-1bf5e072-945e-44ee-882c-59cb3ebdf3fb.jpg",
+      "link": "https://link.coupang.com/a/jAcJSfWuk0",
+      "date": "2026-12-18",
+      "category": "생활·살림",
+      "tags": [
+        "압축팩",
+        "이불정리",
+        "이불보관"
+      ]
+    },
+    {
+      "code": "P0101",
+      "name": "하늬통상 패브릭 이불정리함, 그레이체크, 1개",
+      "price": 7410,
+      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/274255378670751-5ac8fbbd-7d59-440b-b329-1ae5f02eb9b0.jpg",
+      "link": "https://link.coupang.com/a/jAcnmtKk1Y",
+      "date": "2026-12-18",
+      "category": "생활·살림",
+      "tags": [
+        "이불정리함",
+        "이불수납",
+        "수납가방"
+      ]
+    },
+    {
+      "code": "P0102",
+      "name": "소이룸 길이조절 칸막이 분리 수납 정리함 (리뉴얼), 화이트, 6개",
+      "price": 19800,
+      "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/094b/104205bdab21b30bfcfab5480d5a7732f244ae1a3e815467c617ae7e8a69.png",
+      "link": "https://link.coupang.com/a/jAcn59jJtY",
+      "date": "2026-12-18",
+      "category": "생활·살림",
+      "tags": [
+        "옷장정리",
+        "칸막이정리함",
+        "수납정리"
       ]
     }
   ]
