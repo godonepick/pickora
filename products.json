@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
       "code": "P0001",
@@ -1469,6 +1469,48 @@
         "회전트레이",
         "소스정리",
         "양념정리"
+      ]
+    },
+    {
+      "code": "P0106",
+      "name": "원더파파 아기 실리콘 이유식 턱받이, 아이보리 오렌지, 1매, 1개",
+      "price": 5000,
+      "image": "https://t4a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/66810612252063-9cb6ede5-37fd-4772-b869-dce71b5be4a2.jpg",
+      "link": "https://link.coupang.com/a/jEe4fu7Tci",
+      "date": "2026-12-21",
+      "category": "육아용품",
+      "tags": [
+        "실리콘턱받이",
+        "이유식턱받이",
+        "이유식"
+      ]
+    },
+    {
+      "code": "P0107",
+      "name": "락앤락 레빗 사각 이유식 보관용기, 230ml, 그린, 3개",
+      "price": 17900,
+      "image": "https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2024/08/21/11/8/ad9d5122-8191-44b3-a7df-9ca5421f0b71.png",
+      "link": "https://link.coupang.com/a/jEe6Z6osAC",
+      "date": "2026-12-21",
+      "category": "육아용품",
+      "tags": [
+        "이유식용기",
+        "이유식보관",
+        "락앤락"
+      ]
+    },
+    {
+      "code": "P0108",
+      "name": "마더케이 허그 이유식 3구 흡착식판, 크림, 1개",
+      "price": 10990,
+      "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/585047148192817-6af2de74-b07a-4d08-ae7e-cc9929f25d16.jpg",
+      "link": "https://link.coupang.com/a/jEe5JUE4US",
+      "date": "2026-12-21",
+      "category": "육아용품",
+      "tags": [
+        "흡착식판",
+        "이유식식판",
+        "실리콘식판"
       ]
     }
   ]
