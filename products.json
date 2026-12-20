@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "items": [
     {
       "code": "P0001",
@@ -1427,6 +1427,48 @@
         "옷장정리",
         "칸막이정리함",
         "수납정리"
+      ]
+    },
+    {
+      "code": "P0103",
+      "name": "하코리 냉장고 정리 대형 다용도 트레이, 4개, 투명",
+      "price": 18900,
+      "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/3321/a2dd12d711aba0b42166269cd374624a4e7b7909ed5ecdd84186d6ded782.png",
+      "link": "https://link.coupang.com/a/jCN934lYjc",
+      "date": "2026-12-20",
+      "category": "주방",
+      "tags": [
+        "냉장고정리",
+        "정리트레이",
+        "주방정리"
+      ]
+    },
+    {
+      "code": "P0104",
+      "name": "코멧 키친 심플 서랍형 에그트레이 32구",
+      "price": 6890,
+      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/45a6/5fd61977e53238dff5c313123d582406e4649b5f8f89622cf9fdcbca8a0f.jpg",
+      "link": "https://link.coupang.com/a/jCObqKigFM",
+      "date": "2026-12-20",
+      "category": "주방",
+      "tags": [
+        "계란보관함",
+        "에그트레이",
+        "냉장고정리"
+      ]
+    },
+    {
+      "code": "P0105",
+      "name": "디오벨러 높은턱 360도 회전 트레이, 1개, 투명",
+      "price": 8990,
+      "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/6576/2e604f18e25155f190a59f881c534de9160ee25837d7434eba50e290e677.png",
+      "link": "https://link.coupang.com/a/jCOcRd8FDo",
+      "date": "2026-12-20",
+      "category": "주방",
+      "tags": [
+        "회전트레이",
+        "소스정리",
+        "양념정리"
       ]
     }
   ]
