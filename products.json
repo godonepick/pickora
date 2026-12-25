@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-26",
   "items": [
     {
       "code": "P0001",
@@ -1511,6 +1511,48 @@
         "흡착식판",
         "이유식식판",
         "실리콘식판"
+      ]
+    },
+    {
+      "code": "P0109",
+      "name": "[양주] 2027년 14회 양주눈꽃축제 눈썰매장 입장권",
+      "price": 13000,
+      "image": "https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00668506/664239e0-b974-4bec-8a1c-84a4bb29e480.jpg",
+      "link": "https://link.coupang.com/a/jMByoZYtbw",
+      "date": "2026-12-26",
+      "category": "여행·호텔",
+      "tags": [
+        "양주눈꽃축제",
+        "눈썰매장",
+        "장흥"
+      ]
+    },
+    {
+      "code": "P0110",
+      "name": "[충남] 칠갑산 얼음 분수 축제(겨울왕국!)",
+      "price": 12000,
+      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00668506/72e710f4-455e-4ef6-aaf4-9c51ac02bf36.jpg",
+      "link": "https://link.coupang.com/a/jMBzgkRkw8",
+      "date": "2026-12-26",
+      "category": "여행·호텔",
+      "tags": [
+        "칠갑산얼음분수축제",
+        "청양알프스마을",
+        "겨울왕국"
+      ]
+    },
+    {
+      "code": "P0111",
+      "name": "[전북] 지리산 남원 바래봉 눈썰매축제(눈썰매장 이용가능!!)",
+      "price": 10500,
+      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00668506/85ffd80a-1b7f-45e2-932b-23ff19370029.jpg",
+      "link": "https://link.coupang.com/a/jMBz0SKJ8m",
+      "date": "2026-12-26",
+      "category": "여행·호텔",
+      "tags": [
+        "바래봉눈썰매축제",
+        "남원",
+        "지리산"
       ]
     }
   ]
