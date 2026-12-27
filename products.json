@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
       "code": "P0001",
@@ -1595,6 +1595,48 @@
         "주방타이머",
         "쿠킹타이머",
         "주방소품"
+      ]
+    },
+    {
+      "code": "P0115",
+      "name": "피셔프라이스 유아용 허그핏 목욕바가지, 멜로우베이지, 1개",
+      "price": 3900,
+      "image": "https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/07/21/10/9/efdd0eb6-c56b-43f0-9cb6-abd6e6133d14.jpg",
+      "link": "https://link.coupang.com/a/jPPFafIUx2",
+      "date": "2026-12-28",
+      "category": "육아용품",
+      "tags": [
+        "목욕바가지",
+        "아기목욕",
+        "욕실"
+      ]
+    },
+    {
+      "code": "P0116",
+      "name": "말랑하니 유아용 샴푸캡, 코코아밀크, 1개",
+      "price": 10900,
+      "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/7e88/28b792e4b13168e17807f249013c065ff4661d17853e5593c1ce83485012.jpg",
+      "link": "https://link.coupang.com/a/jPPFOedFaC",
+      "date": "2026-12-28",
+      "category": "육아용품",
+      "tags": [
+        "샴푸캡",
+        "아기목욕",
+        "머리감기"
+      ]
+    },
+    {
+      "code": "P0117",
+      "name": "리틀클라우드 다담아 욕실그물망 + 강력 흡착판, 샌드 베이지, 1개",
+      "price": 6000,
+      "image": "https://t2c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2023/06/28/18/7/4090e61c-f029-4b89-a56a-807ad05a51bc.jpg",
+      "link": "https://link.coupang.com/a/jPPGrzEm04",
+      "date": "2026-12-28",
+      "category": "육아용품",
+      "tags": [
+        "욕실그물망",
+        "목욕장난감",
+        "정리"
       ]
     }
   ]
