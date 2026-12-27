@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "code": "P0001",
@@ -1553,6 +1553,48 @@
         "바래봉눈썰매축제",
         "남원",
         "지리산"
+      ]
+    },
+    {
+      "code": "P0112",
+      "name": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg",
+      "price": 6590,
+      "image": "https://t4c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/18729388757488-1b49d1fe-0678-4996-83e9-e9724f137255.jpg",
+      "link": "https://link.coupang.com/a/jOlOO6LBo4",
+      "date": "2026-12-27",
+      "category": "주방",
+      "tags": [
+        "주방저울",
+        "전자저울",
+        "계량"
+      ]
+    },
+    {
+      "code": "P0113",
+      "name": "집사람 내열유리 계량컵 500ml + 스텐 계량스푼 세트, 1세트, 투명(컵), 실버(스푼)",
+      "price": 12900,
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/10/29/13/9/9954caa8-8687-43db-abd7-dfb3756d41ef.jpg",
+      "link": "https://link.coupang.com/a/jOlPrWvPQ4",
+      "date": "2026-12-27",
+      "category": "주방",
+      "tags": [
+        "계량컵",
+        "계량스푼",
+        "베이킹"
+      ]
+    },
+    {
+      "code": "P0114",
+      "name": "탐사 디지털 주방타이머, 화이트, 1개",
+      "price": 3760,
+      "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/5563585363710012-bb3f6382-dc08-42ad-a632-63aa84d9db85.jpg",
+      "link": "https://link.coupang.com/a/jOlObV7Eu4",
+      "date": "2026-12-27",
+      "category": "주방",
+      "tags": [
+        "주방타이머",
+        "쿠킹타이머",
+        "주방소품"
       ]
     }
   ]
