@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "code": "P0001",
@@ -1637,6 +1637,48 @@
         "욕실그물망",
         "목욕장난감",
         "정리"
+      ]
+    },
+    {
+      "code": "P0118",
+      "name": "코멧 간편한 스테인리스 자석 비누홀더, 1개",
+      "price": 4250,
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/107784485587487-6c0a1753-fbf7-43a6-99b0-9baa43da298d.jpg",
+      "link": "https://link.coupang.com/a/jSfo1kqdRk",
+      "date": "2026-12-29",
+      "category": "욕실",
+      "tags": [
+        "비누홀더",
+        "자석비누홀더",
+        "욕실"
+      ]
+    },
+    {
+      "code": "P0119",
+      "name": "[원터치 무타공 치약짜개] 데리하 치약 디스펜서 치약짜개 욕실 위생케어 벽부착형 치약홀더, 1개, 클래식 블랙",
+      "price": 17000,
+      "image": "https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/1006/f5b4e9c290bd20d04cb43cff5286d0abcaa9c74f3a85d0da6aba4c80807a.png",
+      "link": "https://link.coupang.com/a/jSfpEv1zki",
+      "date": "2026-12-29",
+      "category": "욕실",
+      "tags": [
+        "치약짜개",
+        "치약디스펜서",
+        "무타공"
+      ]
+    },
+    {
+      "code": "P0120",
+      "name": "코지드 무타공 수납형 헤어 드라이기 거치대, 2개, 블랙",
+      "price": 19510,
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/images/3f35d64e-a0ef-4b2c-9966-8519af5a8d7214794593325738561869.jpg",
+      "link": "https://link.coupang.com/a/jSfqhtvm4y",
+      "date": "2026-12-29",
+      "category": "욕실",
+      "tags": [
+        "드라이기거치대",
+        "무타공",
+        "욕실수납"
       ]
     }
   ]
