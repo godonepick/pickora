@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "code": "P0001",
@@ -1679,6 +1679,48 @@
         "드라이기거치대",
         "무타공",
         "욕실수납"
+      ]
+    },
+    {
+      "code": "P0121",
+      "name": "모닝글로리 2027 비움 모닝 스탠딩 캘린더 대, 베이지, 1개",
+      "price": 5390,
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/213491672974256-db5a03d6-9aab-4e2e-bc62-56b1ce05ffe7.jpg",
+      "link": "https://link.coupang.com/a/jTUougj7Po",
+      "date": "2026-12-30",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "탁상달력",
+        "2027달력",
+        "새해준비"
+      ]
+    },
+    {
+      "code": "P0122",
+      "name": "인디고 2027 오피셜 A5 위클리 업무용 다이어리, 블러썸, 1개",
+      "price": 14000,
+      "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/36c2/feeccf90824de12e010a28f3d5fbdb5848814ec8026fb495a543450615cb.jpg",
+      "link": "https://link.coupang.com/a/jTUnRpguTQ",
+      "date": "2026-12-30",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "2027다이어리",
+        "위클리다이어리",
+        "업무다이어리"
+      ]
+    },
+    {
+      "code": "P0123",
+      "name": "리템 하이브 데스크오거나이저, 화이트, 1개",
+      "price": 10890,
+      "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/907c/8a61ee3d19200855e71185e90692f76a8ff4a810934653af2a5501e9e93c.jpg",
+      "link": "https://link.coupang.com/a/jTUnd0qBuC",
+      "date": "2026-12-30",
+      "category": "오늘의 트렌드",
+      "tags": [
+        "데스크정리",
+        "책상정리",
+        "오거나이저"
       ]
     }
   ]
