@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "code": "P0001",
@@ -1721,6 +1721,48 @@
         "데스크정리",
         "책상정리",
         "오거나이저"
+      ]
+    },
+    {
+      "code": "P0124",
+      "name": "홈플래닛 접이식 휴대용 알루미늄 노트북 거치대 (휴대용 파우치 포함), 메탈릭 그레이, 1개",
+      "price": 9990,
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/6850755517283728-85c67df6-2eb0-46d3-8c72-742392d7b449.png",
+      "link": "https://link.coupang.com/a/jVHZ9cQW04",
+      "date": "2026-12-31",
+      "category": "디지털·데스크",
+      "tags": [
+        "노트북거치대",
+        "접이식",
+        "데스크"
+      ]
+    },
+    {
+      "code": "P0125",
+      "name": "홈플래닛 탁상용 접이식 스마트폰 거치대 6.5x11x12.5~16.5 cm, 화이트, 2개",
+      "price": 6380,
+      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/fa3cd9fa-fa01-4311-b148-031ade43ea562900900690324919821.png",
+      "link": "https://link.coupang.com/a/jVH6VjuktU",
+      "date": "2026-12-31",
+      "category": "디지털·데스크",
+      "tags": [
+        "휴대폰거치대",
+        "스마트폰거치대",
+        "데스크"
+      ]
+    },
+    {
+      "code": "P0126",
+      "name": "SKY 웰 알루미늄 헤드폰 스탠드 거치대, SKY-HDH1, 블랙, 1개",
+      "price": 7990,
+      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/c2bf/557879301080385ae55c00facd3d92b478927c4e562fc4779022e2873f2d.jpg",
+      "link": "https://link.coupang.com/a/jVH2cR5u56",
+      "date": "2026-12-31",
+      "category": "디지털·데스크",
+      "tags": [
+        "헤드폰거치대",
+        "헤드셋거치대",
+        "데스크"
       ]
     }
   ]
