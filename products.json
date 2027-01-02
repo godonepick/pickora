@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "items": [
     {
       "code": "P0001",
@@ -1763,6 +1763,48 @@
         "헤드폰거치대",
         "헤드셋거치대",
         "데스크"
+      ]
+    },
+    {
+      "code": "P0127",
+      "name": "[부천] [부천] 아쿠아리움+동물원+파충류관+생태 도슨트",
+      "price": 19900,
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00217645/ac8dfb22-042f-4ff4-89f1-a4dad89d39fd.jpg",
+      "link": "https://link.coupang.com/a/jYLM5lHtro",
+      "date": "2027-01-02",
+      "category": "여행·호텔",
+      "tags": [
+        "부천아쿠아리움",
+        "플레이아쿠아리움",
+        "동물원"
+      ]
+    },
+    {
+      "code": "P0128",
+      "name": "[파주] 월롱 딸기체험",
+      "price": 14900,
+      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00668506/a5b2b6c1-116d-4375-9866-36aad86cb470.jpg",
+      "link": "https://link.coupang.com/a/jYLMqKOHkq",
+      "date": "2027-01-02",
+      "category": "여행·호텔",
+      "tags": [
+        "파주딸기체험",
+        "월롱",
+        "딸기따기"
+      ]
+    },
+    {
+      "code": "P0129",
+      "name": "[부산] 아르떼뮤지엄 입장권",
+      "price": 12000,
+      "image": "https://t4a.coupangcdn.com/thumbnails/remote/492x492ex/image/travel_reactor/travelSeller/common/A00668506/63a6c0ea-9f11-4d80-bc80-ccae98bc1ce5.jpg",
+      "link": "https://link.coupang.com/a/jYLLKg2Mkm",
+      "date": "2027-01-02",
+      "category": "여행·호텔",
+      "tags": [
+        "아르떼뮤지엄부산",
+        "미디어아트",
+        "부산"
       ]
     }
   ]
